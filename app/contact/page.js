@@ -55,10 +55,10 @@ export default function ContactPage() {
               className="w-full bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 rounded-xl transition-all shadow-md"
             >
               Send Message
-            </button>
-          </form>
+            </button> 
+          </form> 
         </div>
-      </section>
+      </section> 
 
       {/* Footer / Extra Info */}
       <section className="bg-purple-600 text-purple-100 text-center py-12 px-6">

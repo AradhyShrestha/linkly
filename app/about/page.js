@@ -56,7 +56,7 @@ export default function AboutPage() {
             <h3 className="text-xl font-semibold text-purple-700 mb-3">⚡ Simplicity</h3>
             <p className="text-gray-600">
               We keep things intuitive, fast, and clutter-free — so anyone can shorten a link in seconds.
-            </p>
+            </p> 
           </div>
 
           <div className="bg-white p-6 rounded-2xl shadow hover:scale-105 transition-transform">

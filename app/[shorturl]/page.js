@@ -4,12 +4,12 @@ import clientPromise from "@/lib/mongodb"
 export default async function Page({ params }) {
   const { shorturl } = await params
 
-  const client = await clientPromise
-  const db = client.db('bitlinks')
+  const client = await clientPromise 
+  const db = client.db('bitlinks') 
   const collection = db.collection('url')
 
-  const doc = await collection.findOne({
-    shorturl: shorturl
+  const doc = await collection.findOne({ 
+    shorturl: shorturl 
   })
   if(doc){
     redirect(doc.url)

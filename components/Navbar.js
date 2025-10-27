@@ -17,7 +17,7 @@ const Navbar = () => {
     <header className="sticky top-0 z-50 w-full border-b border-purple-500/30 bg-purple-600/90 backdrop-blur-md text-white">
       <div className="container mx-auto flex items-center justify-between px-4 py-3">
         {/* Logo */}
-        <Link
+        <Link   
           href="/"
           className="text-3xl font-extrabold tracking-tight hover:opacity-90 transition-opacity"
         >

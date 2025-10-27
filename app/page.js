@@ -104,7 +104,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+ 
       {/* CTA Section */}
       <section className="bg-purple-600 text-white py-20 px-6 md:px-16 lg:px-24 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">

@@ -8,7 +8,7 @@ export async function POST(request) {
 
   const doc = await collection.findOne({
     shorturl: body.shorturl
-  })
+  }) 
   if(doc){
     return Response.json({sucess: false, error: true, message: 'ShortURL already exists' })
   }

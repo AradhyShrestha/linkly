@@ -16,11 +16,10 @@ export const metadata = {
   title: "Linkly — Free, Fast & Simple URL Shortener",
   description:
     "Linkly is a simple and fast URL shortener that lets you shorten long links, share them easily, and track clicks — all for free.",
-};
-
+}; 
 
 export default function RootLayout({ children }) {
-  return (
+  return ( 
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased  bg-purple-50`}

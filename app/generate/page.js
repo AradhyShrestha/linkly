@@ -70,7 +70,7 @@ const page = () => {
                 <p className="text-sm text-gray-500 mt-2">
                     ✨ Your links are secure, fast, and 100% free to create.
                 </p>
-
+ 
                 {generated &&
                     <code className='bg-gray-400 text-white p-0.5 flex justify-center items-center'>
                         Your Link: <Link target='_blank' href={generated}>{generated}</Link>
