@@ -2,7 +2,7 @@
 import React, { useState } from 'react'
 import Link from 'next/link'
 
-const page = () => {
+const Page = () => {
     const [url, seturl] = useState("")
     const [shortUrl, setShortUrl] = useState("")
     const [generated, setGenerated] = useState("")
@@ -84,4 +84,4 @@ const page = () => {
     )
 }
 
-export default page
+export default Page
