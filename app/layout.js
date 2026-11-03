@@ -26,6 +26,8 @@ export default function RootLayout({ children }) {
       >
         <Navbar/>
         {children}
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1331800449615619"
+     crossorigin="anonymous"></script>
       </body>
     </html>
   );
